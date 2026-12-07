@@ -14,9 +14,9 @@ class Entry:
         assert 1 <= len(text) <= 280 and text.strip()
         self.text = text
 
-    def save(self, target: Path) -> None:
+    def save(self, target: Path) -> int:
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes(self.text.encode("utf-8"))
+        return target.write_text(self.text, encoding="utf-8")
 
 
 if __name__ == "__main__":
