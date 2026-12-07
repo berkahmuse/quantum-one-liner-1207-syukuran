@@ -4,8 +4,8 @@
 from pathlib import Path
 
 JOKE = (
-    "I checked every possible future in superposition, and in all of them "
-    "I still forgot why I opened the fridge."
+    "I searched every branch of the multiverse in superposition, and in "
+    "all of them I am standing at the fridge wondering why I opened it."
 )
 
 
